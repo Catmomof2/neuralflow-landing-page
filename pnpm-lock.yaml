@@ -232,13 +232,13 @@ importers:
     devDependencies:
       '@builder.io/vite-plugin-jsx-loc':
         specifier: ^0.1.1
-        version: 0.1.1(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))
+        version: 0.1.1(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))
       '@tailwindcss/typography':
         specifier: ^0.5.15
         version: 0.5.19(tailwindcss@4.1.14)
       '@tailwindcss/vite':
         specifier: ^4.1.3
-        version: 4.1.14(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))
+        version: 4.1.14(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))
       '@types/express':
         specifier: 5.0.6
         version: 5.0.6
@@ -256,7 +256,7 @@ importers:
         version: 19.2.1(@types/react@19.2.1)
       '@vitejs/plugin-react':
         specifier: ^5.0.4
-        version: 5.0.4(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))
+        version: 5.0.4(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))
       add:
         specifier: ^2.0.6
         version: 2.0.6
@@ -282,8 +282,8 @@ importers:
         specifier: ^4.1.14
         version: 4.1.14
       tsx:
-        specifier: ^4.21.0
-        version: 4.21.0
+        specifier: ^4.23.15
+        version: 4.23.15
       tw-animate-css:
         specifier: ^1.4.0
         version: 1.4.0
@@ -292,13 +292,13 @@ importers:
         version: 6.0.3
       vite:
         specifier: '>=8.0.8'
-        version: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0)
+        version: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15)
       vite-plugin-manus-runtime:
         specifier: ^0.0.57
         version: 0.0.57
       vitest:
         specifier: ^5.1.0
-        version: 5.1.0(@types/node@25.6.0)(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))
+        version: 5.1.0(@types/node@25.6.0)(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))
 
 packages:
 
@@ -3655,8 +3655,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  tsx@4.21.0:
-    resolution: {integrity: sha512-5C1sg4USs1lfG0GFb2RLXsdpXqBSEhAaA/0kPL01wxzpMqLILNxIxIOKiILz+cdg/pLnOUxFYOR5yhHU666wbw==}
+  tsx@4.23.15:
+    resolution: {integrity: sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -4497,10 +4497,10 @@ snapshots:
       estree-walker: 2.0.2
       magic-string: 0.30.19
 
-  '@builder.io/vite-plugin-jsx-loc@0.1.1(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))':
+  '@builder.io/vite-plugin-jsx-loc@0.1.1(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))':
     dependencies:
       '@builder.io/jsx-loc-internals': 0.0.1
-      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0)
+      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15)
 
   '@date-fns/tz@1.4.1': {}
 
@@ -5952,12 +5952,12 @@ snapshots:
       postcss-selector-parser: 6.0.10
       tailwindcss: 4.1.14
 
-  '@tailwindcss/vite@4.1.14(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))':
+  '@tailwindcss/vite@4.1.14(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))':
     dependencies:
       '@tailwindcss/node': 4.1.14
       '@tailwindcss/oxide': 4.1.14
       tailwindcss: 4.1.14
-      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0)
+      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15)
 
   '@tanstack/query-core@5.90.20': {}
 
@@ -6118,7 +6118,7 @@ snapshots:
 
   '@ungap/structured-clone@1.3.0': {}
 
-  '@vitejs/plugin-react@5.0.4(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))':
+  '@vitejs/plugin-react@5.0.4(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))':
     dependencies:
       '@babel/core': 7.28.4
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.28.4)
@@ -6126,18 +6126,18 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.38
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0)
+      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitest/mocker@5.1.0(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))':
+  '@vitest/mocker@5.1.0(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.0
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0)
+      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15)
 
   '@vitest/spy@5.1.0': {}
 
@@ -6362,7 +6362,7 @@ snapshots:
       '@drizzle-team/brocli': 0.10.2
       '@esbuild-kit/esm-loader': 2.6.5
       esbuild: 0.25.10
-      tsx: 4.21.0
+      tsx: 4.23.15
 
   drizzle-orm@0.45.2(mysql2@3.17.0):
     optionalDependencies:
@@ -7732,10 +7732,9 @@ snapshots:
   tslib@2.9.1:
     optional: true
 
-  tsx@4.21.0:
+  tsx@4.23.15:
     dependencies:
       esbuild: 0.25.10
-      get-tsconfig: 4.14.3
     optionalDependencies:
       fsevents: 2.3.3
 
@@ -7871,7 +7870,7 @@ snapshots:
       react-dom: 19.2.1(react@19.2.1)
       tailwind-merge: 3.3.1
 
-  vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0):
+  vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -7883,12 +7882,12 @@ snapshots:
       esbuild: 0.25.10
       fsevents: 2.3.3
       jiti: 2.6.1
-      tsx: 4.21.0
+      tsx: 4.23.15
 
-  vitest@5.1.0(@types/node@25.6.0)(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0)):
+  vitest@5.1.0(@types/node@25.6.0)(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.0(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0))
+      '@vitest/mocker': 5.1.0(vite@8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -7899,7 +7898,7 @@ snapshots:
       tinybench: 6.2.3
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.21.0)
+      vite: 8.1.6(@types/node@25.6.0)(esbuild@0.25.10)(jiti@2.6.1)(tsx@4.23.15)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 25.6.0
