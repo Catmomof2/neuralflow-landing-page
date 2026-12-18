@@ -1,0 +1,395 @@
+1
+00:00:00,000 --> 00:00:02,612
+Tired of manually connecting your tools and
+
+2
+00:00:02,612 --> 00:00:04,678
+wasting hours on repetitive tasks?
+
+3
+00:00:04,678 --> 00:00:08,323
+Meet NeuralFlow, the AI-powered workflow automation platform
+
+4
+00:00:08,323 --> 00:00:10,510
+that does the heavy lifting for you.
+
+5
+00:00:10,510 --> 00:00:11,968
+In the next few minutes,
+
+6
+00:00:11,968 --> 00:00:14,580
+we'll show you how NeuralFlow connects your
+
+7
+00:00:14,580 --> 00:00:16,524
+tools, automates your processes,
+
+8
+00:00:16,524 --> 00:00:18,590
+and gives your team its time back.
+
+9
+00:00:18,590 --> 00:00:19,440
+Let's dive in.
+
+10
+00:00:19,840 --> 00:00:22,707
+Today's teams use dozens of different tools.
+
+11
+00:00:22,707 --> 00:00:24,662
+Your CRM, your email platform,
+
+12
+00:00:24,662 --> 00:00:26,813
+your project management software,
+
+13
+00:00:26,813 --> 00:00:29,875
+your payment processor. But here's the problem:
+
+14
+00:00:29,875 --> 00:00:31,830
+they don't talk to each other.
+
+15
+00:00:31,830 --> 00:00:33,720
+That means manual data entry,
+
+16
+00:00:33,720 --> 00:00:36,196
+missed opportunities, and wasted time.
+
+17
+00:00:36,196 --> 00:00:38,021
+A customer fills out a form,
+
+18
+00:00:38,021 --> 00:00:40,367
+and someone has to manually create a
+
+19
+00:00:40,367 --> 00:00:41,605
+record in your CRM.
+
+20
+00:00:41,605 --> 00:00:42,843
+A payment comes in,
+
+21
+00:00:42,843 --> 00:00:45,515
+and you manually update your spreadsheet.
+
+22
+00:00:45,515 --> 00:00:47,144
+A support ticket arrives,
+
+23
+00:00:47,144 --> 00:00:49,360
+and you manually notify your team.
+
+24
+00:00:49,360 --> 00:00:51,641
+It's inefficient. It's error-prone.
+
+25
+00:00:51,641 --> 00:00:53,400
+And it's costing you money.
+
+26
+00:00:53,800 --> 00:00:56,057
+That's where NeuralFlow comes in.
+
+27
+00:00:56,057 --> 00:00:59,887
+NeuralFlow is an AI-powered workflow automation platform
+
+28
+00:00:59,887 --> 00:01:02,760
+that connects all your tools and automates
+
+29
+00:01:02,760 --> 00:01:04,812
+your most important processes.
+
+30
+00:01:04,812 --> 00:01:07,616
+No coding required. No complicated setup.
+
+31
+00:01:07,616 --> 00:01:09,600
+Just drag, drop, and connect.
+
+32
+00:01:10,000 --> 00:01:12,211
+Let's walk through a real example.
+
+33
+00:01:12,211 --> 00:01:14,683
+Imagine you want to automate your lead
+
+34
+00:01:14,683 --> 00:01:17,414
+capture process. First, you set a trigger:
+
+35
+00:01:17,414 --> 00:01:19,561
+when a contact form is submitted.
+
+36
+00:01:19,561 --> 00:01:20,926
+Then you add actions:
+
+37
+00:01:20,926 --> 00:01:22,943
+create a contact in Salesforce,
+
+38
+00:01:22,943 --> 00:01:24,308
+send a welcome email,
+
+39
+00:01:24,308 --> 00:01:25,804
+add to a Slack channel.
+
+40
+00:01:25,804 --> 00:01:28,536
+But here's where NeuralFlow gets powerful.
+
+41
+00:01:28,536 --> 00:01:30,032
+You can add AI actions.
+
+42
+00:01:30,032 --> 00:01:32,373
+Analyze the lead message for intent.
+
+43
+00:01:32,373 --> 00:01:34,324
+Score the lead based on value.
+
+44
+00:01:34,324 --> 00:01:36,405
+Route it to the right sales rep.
+
+45
+00:01:36,405 --> 00:01:38,747
+All without writing a single line of
+
+46
+00:01:38,747 --> 00:01:40,893
+code. And you can see exactly how
+
+47
+00:01:40,893 --> 00:01:44,080
+your workflow will execute before you turn it on.
+
+48
+00:01:44,480 --> 00:01:47,301
+NeuralFlow connects to the tools your team
+
+49
+00:01:47,301 --> 00:01:49,317
+already uses, including Slack,
+
+50
+00:01:49,317 --> 00:01:52,205
+Salesforce, HubSpot, Stripe, Google Sheets,
+
+51
+00:01:52,205 --> 00:01:54,758
+Zapier, and Airtable. And if your tool
+
+52
+00:01:54,758 --> 00:01:56,437
+isn't in the marketplace,
+
+53
+00:01:56,437 --> 00:01:59,191
+no problem. Custom webhooks and APIs mean
+
+54
+00:01:59,191 --> 00:02:01,475
+you can integrate almost anything.
+
+55
+00:02:01,475 --> 00:02:03,827
+So a customer payment can trigger a
+
+56
+00:02:03,827 --> 00:02:06,245
+Slack notification, update your CRM,
+
+57
+00:02:06,245 --> 00:02:09,201
+generate an invoice, and send a confirmation
+
+58
+00:02:09,201 --> 00:02:10,880
+email, all automatically.
+
+59
+00:02:11,280 --> 00:02:14,373
+But here's what really sets NeuralFlow apart:
+
+60
+00:02:14,373 --> 00:02:16,985
+built-in AI actions. Use AI to process
+
+61
+00:02:16,985 --> 00:02:20,010
+data, extract information, generate content,
+
+62
+00:02:20,010 --> 00:02:22,141
+and make intelligent decisions,
+
+63
+00:02:22,141 --> 00:02:23,928
+all inside your workflows.
+
+64
+00:02:23,928 --> 00:02:26,059
+When a support ticket comes in,
+
+65
+00:02:26,059 --> 00:02:28,327
+NeuralFlow can extract the issue,
+
+66
+00:02:28,327 --> 00:02:31,833
+analyze the sentiment to prioritize urgent tickets,
+
+67
+00:02:31,833 --> 00:02:33,895
+generate a suggested response,
+
+68
+00:02:33,895 --> 00:02:35,957
+and route it to the right team
+
+69
+00:02:35,957 --> 00:02:39,600
+member, in seconds. All powered by AI. All automatic.
+
+70
+00:02:40,000 --> 00:02:41,919
+Once your workflows are live,
+
+71
+00:02:41,919 --> 00:02:45,361
+NeuralFlow gives you complete visibility into what's
+
+72
+00:02:45,361 --> 00:02:48,273
+happening. See every execution in real time.
+
+73
+00:02:48,273 --> 00:02:50,192
+How many leads were captured?
+
+74
+00:02:50,192 --> 00:02:51,912
+How many reached your CRM?
+
+75
+00:02:51,912 --> 00:02:53,435
+Where did errors occur?
+
+76
+00:02:53,435 --> 00:02:56,280
+Detailed logs show exactly what happened at
+
+77
+00:02:56,280 --> 00:02:58,530
+each step, so you can debug issues
+
+78
+00:02:58,530 --> 00:03:00,979
+quickly. And if something goes wrong,
+
+79
+00:03:00,979 --> 00:03:04,222
+you're notified immediately. That's how you trust
+
+80
+00:03:04,222 --> 00:03:07,200
+NeuralFlow with your most critical processes.
+
+81
+00:03:07,600 --> 00:03:09,571
+So what does that add up to?
+
+82
+00:03:09,571 --> 00:03:13,161
+Fewer manual handoffs. Fewer copy-and-paste errors.
+
+83
+00:03:13,161 --> 00:03:15,343
+And more time for the work only
+
+84
+00:03:15,343 --> 00:03:16,540
+your team can do.
+
+85
+00:03:16,540 --> 00:03:19,355
+Automate lead capture and qualification,
+
+86
+00:03:19,355 --> 00:03:21,608
+and every new lead is scored and
+
+87
+00:03:21,608 --> 00:03:23,649
+routed the moment it arrives.
+
+88
+00:03:23,649 --> 00:03:26,747
+Automate invoicing, and a payment can update
+
+89
+00:03:26,747 --> 00:03:29,281
+your records and notify your team in
+
+90
+00:03:29,281 --> 00:03:32,307
+minutes, not days. The repetitive work runs
+
+91
+00:03:32,307 --> 00:03:34,560
+itself. Your team gets to focus.
+
+92
+00:03:34,960 --> 00:03:37,426
+Ready to automate your workflows and give
+
+93
+00:03:37,426 --> 00:03:38,870
+your team its time back?
+
+94
+00:03:38,870 --> 00:03:40,615
+See the NeuralFlow live demo,
+
+95
+00:03:40,615 --> 00:03:42,179
+linked in the description,
+
+96
+00:03:42,179 --> 00:03:44,946
+and explore the workflow builder for yourself.
+
+97
+00:03:44,946 --> 00:03:46,510
+Build your first workflow,
+
+98
+00:03:46,510 --> 00:03:48,976
+connect your tools, and start automating.
+
+99
+00:03:48,976 --> 00:03:50,480
+Your team will thank you.
